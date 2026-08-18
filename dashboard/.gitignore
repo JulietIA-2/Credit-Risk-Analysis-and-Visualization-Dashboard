@@ -1,0 +1,16 @@
+# Model/data files — too large for git, fetched from Google Drive on
+# first run instead (see src/remote.py and the README's deployment section)
+models/*.json
+models/quick_score/*.pkl
+models/quick_score/*.json
+data/*.csv
+
+# Keep the folders themselves so the app doesn't error on a missing directory
+!models/.gitkeep
+!data/.gitkeep
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.streamlit/secrets.toml
